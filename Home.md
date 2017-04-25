@@ -4,4 +4,4 @@ Here the WIKI pages how to use Johannes. The documentation comes in a continuous
 
 ## The main chapters
 
-# [The Model](chapters/VARIABLES.md)
+# [The Model](VARIABLES)
