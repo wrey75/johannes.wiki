@@ -18,7 +18,11 @@ of the website.
 
 The menus are used to add menus in some parts of the application.
 
-## `ads` - The advertising
+## `widget` - The widgets
 
-The advertising (made through Google or other website) are set in this prefix.
+The main widgets you can find is:
+
+- `widget.advertising` (not protected) is for Google AdSense advertising. You just have to put your AdSense code and the system will inject the code into your page.
+- `widget.analytics` (not protected) will inject the code for analytics into your page. You can inject Google Tag Manager or other.
+
 
