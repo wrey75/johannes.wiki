@@ -4,4 +4,4 @@ Here the WIKI pages how to use Johannes. The documentation comes in a continuous
 
 ## The main chapters
 
-# [The Model](VARIABLES)
+- [The Data Model](The-data-model) is the key of data injection. You will find all the information that reports to variables understood by the template.
