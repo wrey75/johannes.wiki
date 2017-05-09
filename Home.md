@@ -10,8 +10,16 @@ works fine.
 
 ## The main chapters
 
-- [Security][Security] is about the security you will find
+- [Concept](Concept) describes the concepts of the project.
+- [Themes](Themes) will describe how to create your own theme.
+- [Security](Security) is about the security you will find
 in the framework.
 - The [Data Model](Data-Model) is the key of data injection.
 You will find all the information that reports to variables understood by the template.
+
+There is also a [TODO List](Todo-List) which lists the things
+to be done in the future. This is more a road map but not
+very accurate. If you want to see new features, just drop an issue
+ticket.
+
 

@@ -1,4 +1,5 @@
-# What is Johannes?
+# Installation
+## What is Johannes?
 
 Johannes is like [Jekyll](https://jekyllrb.com/) or [Drupal](https://www.drupal.org/), 
 it is a CMS especially created for developpers. But there are some major
@@ -12,7 +13,7 @@ it is using Mustache to render the pages.
 - There is no database behind the CMS but an agnostic interface is planned
 including file system, SQL and MongoDB repositories.
 
-# Installation
+## Installation
 
 The simplest way to install the CMS is to use [Composer](http://getcomposer.org/). 
 Add `wrey/johannes` to your project's `composer.json`:

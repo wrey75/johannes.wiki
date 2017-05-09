@@ -1,19 +1,4 @@
-# Helpers
 
-Helpers are simple things you can access. There are 
-two different things: the helpers provided by the plugins
-and the system helpers.
-
-
-
-# Installation
-
-You can deploy with composer.
-
-
-# The model
-
-Johannes is based on a template-rendering. 
 
 # Johannes -- A tutorial.
 
@@ -31,11 +16,6 @@ objects.
 - Provide a template.
 
 - Render the page.
-
-## Plugins
-
-Johannes can (and should use) plugins. Un plugin is something
-which give more power to the CMS.
 
 
 ## Barebone components
@@ -127,21 +107,4 @@ scripts are kept in the order they are added.
 
 In the version 1, no ordering is possible. But it should be easy to add
 in future version if needed.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
