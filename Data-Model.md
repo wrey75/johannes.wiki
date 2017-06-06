@@ -55,6 +55,16 @@ informations.
 
 - `page.title` is the title of the page. Usually, the theme will add the name
 of the website just after the page title but it's up to the theme.
+- `page.css` is reserved and used by the template (or more exactly the theme
+to output the CSS files). This is implemented as a callback because the 
+output of the files could be optimized in future releases.
+- `page.metas` is also a reserved tag and should be used only by the
+template to fill the meta tags.
+
+- `page.head.tags` is used to send back all the tags used in the <head>
+tag (links for css, scripts and others).
+
+ 
 
 ## `menus` - The menus
 

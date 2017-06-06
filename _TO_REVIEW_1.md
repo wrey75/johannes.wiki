@@ -10,50 +10,7 @@ The HTML escaping relies on `std::html()` rather than `htmlentities()`
 or `htmlspecialchars()`. This choice has been made to keep compatible
 with the original rendering of the koikonfait website.
 
-## Helpers
-
-Some helpers are available "out-of-the-box". 
-
-### Upper and lower case
-
-We provide 4 fileters:
-
-- `case.upper` will convert all the characters in upper case. This operation
-can also be done through the CSS.
-
-- `case.lower` same as `case.upper` but for lowering the characters.
-
-- `case.capitalize` will capitalize (set to uppercase) the first letter of
-the text.
-
-- `case.capitalizeAll` has the same behaviour but applies on each word. Note
-this is a CSS equivalent (`text-transform: capitalize;`).
-
-Using the CSS capabilities is a good option (rather than doing it on the server-side)
-but it's up to you.
-
-## Carriage returns
-
-- `br` will transform you carriage returns into `<br>` tags. Note this is necessary to
-output in HTML (if not, the text "`<br>`" will appear!). Using this filter protects your
-text because it applies after encoding to HTML.
-
-- `stream` will remove all the carriage returns. Works both on HTML and plain text.
-
 ## Special stuff
-
-Note the term "crypt" is not correct. These filters are NOT intended to crypt your data.
-
-- `crypt.base64` will convert the text in base 64.
-
-- `crypt.md5` will convert the text in a MD5 32-characters value (hexadecimal).  
-
-- `crypt.password` will convert the text in a password using the `password_hash()`
-PHP function. Note a new password is generated each time (for the same text,
-the resulting one will differ).
-
-- `crypt.hide` will convert the text to "`***`". The number of asterisk is related
-to the length of the original value.
 
 ## Lambdas
 
