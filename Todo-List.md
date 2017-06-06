@@ -4,6 +4,7 @@ This list gives extensions and possibilities to add
 to the Johannes CMS. This list is a memo and should be transferred
 to Issues in the GitHub environment.
 
+
 ## Compression
 
 PHP can gzip the pages. It is very simple. Currently this is not
